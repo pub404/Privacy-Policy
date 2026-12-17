@@ -186,16 +186,11 @@
     </p>
 
     <p>
-        <strong>Age and parental consent.</strong> Before leagues are enabled, the app asks for your
-        birth year. If you are under the age of digital consent in your country, the app asks for a
-        parent's or guardian's email address so that the parent can confirm consent. The parent's
-        email is used only for this confirmation.
-    </p>
-
-    <p>
-        <strong>Leagues.</strong> If you take part in weekly leagues, your nickname, buddy, and weekly
-        XP are visible to other learners in the same league group. No real names, photos, chat, or
-        free text are shown to other users.
+        <strong>No public profile.</strong> Your nickname, buddy and progress are visible only to you.
+        Earlier versions of the app had weekly leagues that asked for a birth year and, for younger
+        learners, a parent's email. Leagues have been removed: the app no longer asks for or shows this
+        information, and any of it left in an older account is deleted the next time the app saves
+        your progress, or when you delete your data or account.
     </p>
 
     <p>
@@ -205,8 +200,16 @@
     </p>
 
     <p>
-        <strong>No ads, no tracking.</strong> MyEnglish does not show advertising, does not use
-        advertising identifiers, and does not include analytics or third-party tracking SDKs.
+        <strong>No ads.</strong> MyEnglish does not show advertising, does not use advertising
+        identifiers or the Android ID, and does not personalize ads.
+    </p>
+
+    <p>
+        <strong>Usage statistics and crash reports.</strong> To keep the app working and improve
+        lessons, release versions of the app use Google Firebase Analytics and Crashlytics. They
+        collect app events (for example, a lesson started or finished, or a voice download result),
+        crash reports, device model, operating system and app version, and an app installation ID.
+        This information is not linked to your name, email or nickname.
     </p>
 
     <p>
@@ -225,6 +228,10 @@
             <strong>Google Firebase</strong> (Authentication and Realtime Database) stores your account
             and learning profile. Our database is hosted in the European Union (europe-west1).
             See the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.
+        </li>
+        <li>
+            <strong>Google Firebase Analytics and Crashlytics</strong> receive the usage statistics
+            and crash reports described above.
         </li>
         <li>
             <strong>Google Sign-In and Google Play Services</strong> are used to sign you in and to
@@ -247,8 +254,7 @@
 
     <p>
         Data is sent over encrypted connections (HTTPS). Database access rules allow each signed-in
-        user to read and change only their own profile and progress; only league entries
-        (nickname, buddy, weekly XP) are readable by other signed-in learners.
+        user to read and change only their own profile and progress.
     </p>
 
     <h2>How long we keep information</h2>
@@ -259,8 +265,9 @@
             deleted when you delete your account.
         </li>
         <li>
-            <strong>League entries</strong> belong to a weekly league and are removed when you leave
-            a league or delete your account.
+            <strong>Usage statistics and crash reports</strong> are kept by Firebase and deleted
+            automatically: usage statistics after at most 14 months, crash reports after 90 days.
+            They are not linked to your account, so deleting your account does not remove them.
         </li>
         <li>
             <strong>On-device settings</strong> stay on your device until you clear the app's data or
@@ -296,9 +303,8 @@
     <h2>Children’s privacy</h2>
 
     <p>
-        MyEnglish is designed for learners aged 12 and over. It collects no real names or photos and
-        has no chat. Where the law requires parental consent for a user's age, leagues stay disabled
-        until a parent or guardian confirms. We do not knowingly collect personal information from
+        MyEnglish is designed for learners aged 12 and over. It collects no real names or photos, has no
+        chat, and shows nothing about you to other users. We do not knowingly collect personal information from
         children under 12. If you are a parent or guardian and believe your child has provided us with
         personal information without your consent, contact us at <a href="mailto:arakelyan.sep@gmail.com">arakelyan.sep@gmail.com</a> and we will delete it.
     </p>
